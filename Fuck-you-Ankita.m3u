@@ -1,9 +1,1 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Spice FM 96.4" tvg-logo="https://www.jagobd.com/wp-content/uploads/2017/05/spicefm-150x150.webp" group-title="JagoBD",Spice FM 96.4
-#EXTVLCOPT:http-referrer=https://www.jagobd.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://stream.spicefmbd.com/stream.m3u8|Referer=https://www.jagobd.com/
-#EXTINF:-1 tvg-id="" tvg-name="Radio Din Raat FM" tvg-logo="https://www.jagobd.com/wp-content/uploads/2017/05/radiodinraat-150x150.webp" group-title="JagoBD",Radio Din Raat FM
-#EXTVLCOPT:http-referrer=https://www.jagobd.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://mtv.sunplex.live/Radio-dinraat/tracks-a1/mono.m3u8|Referer=https://www.jagobd.com/
